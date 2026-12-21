@@ -1,0 +1,67 @@
+# ─────────────────────────────────────────────
+# Default: Auto-detect text files, force LF on checkout
+# ─────────────────────────────────────────────
+* text=auto eol=lf
+
+# ─────────────────────────────────────────────
+# Explicitly force LF for source files
+# (Ensures Git doesn't misidentify them)
+# ─────────────────────────────────────────────
+*.js      text eol=lf
+*.mjs     text eol=lf
+*.cjs     text eol=lf
+*.json    text eol=lf
+*.md      text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+
+# ─────────────────────────────────────────────
+# Shell scripts & Hooks — MUST NEVER have CRLF
+# ─────────────────────────────────────────────
+*.sh      text eol=lf
+*.bash    text eol=lf
+.husky/*  text eol=lf
+
+# ─────────────────────────────────────────────
+# Git config — MUST be LF to prevent parsing issues
+# ─────────────────────────────────────────────
+.gitattributes text eol=lf
+
+# ─────────────────────────────────────────────
+# Binary files (Git should never diff/merge these)
+# ─────────────────────────────────────────────
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.ico     binary
+*.webp    binary
+*.woff    binary
+*.woff2   binary
+*.ttf     binary
+*.eot     binary
+*.pdf     binary
+*.zip     binary
+*.gz      binary
+*.tar     binary
+
+# SVGs and lockfiles are text; retain readable diffs and normal merge behavior.
+*.svg               text eol=lf
+package-lock.json   text eol=lf
+yarn.lock           text eol=lf
+pnpm-lock.yaml      text eol=lf
+npm-shrinkwrap.json text eol=lf
+
+# ─────────────────────────────────────────────
+# Prevent Git from exporting these
+# ─────────────────────────────────────────────
+.vercel/**         export-ignore
+.github/**         export-ignore
+tests/**           export-ignore
+
+# ─────────────────────────────────────────────
+# Language & diff hints
+# ─────────────────────────────────────────────
+*.js      linguist-language=JavaScript
+*.json    linguist-language=JSON
+*.md      linguist-documentation
