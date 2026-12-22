@@ -46,7 +46,7 @@ The backend repository contains the API implementation and modular OpenAPI speci
 
 ## Commit messages
 
-Commits are checked with Commitlint and a Husky `commit-msg` hook. The first-install command above installs and configures the hook. See the [commit convention](./docs/COMMIT_CONVENTION.md) for the required format and examples.
+Commits are checked with Commitlint and a Husky `commit-msg` hook. A `pre-commit` hook also runs ESLint and Prettier on staged JavaScript and JSX files. The first-install command above installs and configures the hooks. See the [commit convention](./docs/COMMIT_CONVENTION.md) for the required format and examples.
 
 ## License
 

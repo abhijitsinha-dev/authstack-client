@@ -3,7 +3,8 @@
 This document defines the **commit message convention** used in the
 `authstack-client` project. It helps keep commit history clear and consistent.
 
-Commitlint enforces these rules automatically through a Husky `commit-msg` hook.
+Commitlint enforces these rules through a Husky `commit-msg` hook. A Husky
+`pre-commit` hook runs ESLint and Prettier on staged JavaScript and JSX files.
 
 ---
 
