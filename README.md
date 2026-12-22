@@ -20,7 +20,7 @@ The backend already provides authentication and account-management APIs, includi
 Install a compatible version of Node.js and npm, then run these commands from the `client` directory:
 
 ```sh
-npm install
+npm install --save-dev @commitlint/cli@21.3.0 @commitlint/config-conventional@21.3.0 husky@9.1.7
 npm run dev
 ```
 
@@ -43,6 +43,10 @@ Vite prints the local development URL in the terminal.
 ## Backend API
 
 The backend repository contains the API implementation and modular OpenAPI specifications in `docs/api/`. Its README includes backend setup instructions. When the backend is running locally, the interactive API documentation is available at [http://localhost:5000/api-docs](http://localhost:5000/api-docs).
+
+## Commit messages
+
+Commits are checked with Commitlint and a Husky `commit-msg` hook. The first-install command above installs and configures the hook. See the [commit convention](./docs/COMMIT_CONVENTION.md) for the required format and examples.
 
 ## License
 
