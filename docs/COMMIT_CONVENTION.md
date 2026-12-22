@@ -62,19 +62,19 @@ type(scope): [emoji] message header
 
 ## 🔖 Types
 
-| Commit Type | Title                    | Description                                                | Emoji |
-| ----------- | ------------------------ | ---------------------------------------------------------- | :---: |
-| `feat`      | Features                 | A new frontend feature                                     |  ✨   |
-| `fix`       | Bug Fixes                | A bug fix                                                  |  🐛   |
-| `docs`      | Documentation            | Documentation-only changes                                 |  📚   |
-| `style`     | Styles                   | Formatting or styling changes without behavior changes     |  💎   |
-| `refactor`  | Code Refactoring         | A code change that adds no feature and fixes no bug         |  📦   |
-| `perf`      | Performance Improvements | A code change that improves performance                    |  🚀   |
-| `test`      | Tests                    | Adding or correcting tests                                 |  🚨   |
-| `build`     | Builds                   | Build system or dependency changes                        |  🛠   |
-| `ci`        | Continuous Integration   | CI configuration or script changes                         |  ⚙️   |
-| `chore`     | Chores                   | Other changes outside source or test code                  |  ♻️   |
-| `revert`    | Reverts                  | Reverting a previous commit                                |  🗑   |
+| Commit Type | Title                    | Description                                            | Emoji |
+| ----------- | ------------------------ | ------------------------------------------------------ | :---: |
+| `feat`      | Features                 | A new frontend feature                                 |  ✨   |
+| `fix`       | Bug Fixes                | A bug fix                                              |  🐛   |
+| `docs`      | Documentation            | Documentation-only changes                             |  📚   |
+| `style`     | Styles                   | Formatting or styling changes without behavior changes |  💎   |
+| `refactor`  | Code Refactoring         | A code change that adds no feature and fixes no bug    |  📦   |
+| `perf`      | Performance Improvements | A code change that improves performance                |  🚀   |
+| `test`      | Tests                    | Adding or correcting tests                             |  🚨   |
+| `build`     | Builds                   | Build system or dependency changes                     |   🛠   |
+| `ci`        | Continuous Integration   | CI configuration or script changes                     |  ⚙️   |
+| `chore`     | Chores                   | Other changes outside source or test code              |  ♻️   |
+| `revert`    | Reverts                  | Reverting a previous commit                            |   🗑   |
 
 ---
 
@@ -83,13 +83,13 @@ type(scope): [emoji] message header
 > **Custom scopes are welcome** whenever a change applies to a specialized
 > module or feature.
 
-| Commit Scope | Description                              | Example                                        |
-| :----------- | :--------------------------------------- | :--------------------------------------------- |
-| `auth`       | Authentication screens and flows        | `feat(auth): ✨ add password reset form`       |
-| `ui`         | Shared components, layout, and styling  | `style(ui): 💎 refine button spacing`          |
-| `api`        | Backend API integration                 | `feat(api): ✨ add session refresh request`   |
-| `config`     | Vite, ESLint, Prettier, and app settings| `chore(config): ♻️ configure vite aliases`    |
-| `deps`       | Package installation or upgrades        | `build(deps): 🛠 add react router`             |
+| Commit Scope | Description                              | Example                                     |
+| :----------- | :--------------------------------------- | :------------------------------------------ |
+| `auth`       | Authentication screens and flows         | `feat(auth): ✨ add password reset form`    |
+| `ui`         | Shared components, layout, and styling   | `style(ui): 💎 refine button spacing`       |
+| `api`        | Backend API integration                  | `feat(api): ✨ add session refresh request` |
+| `config`     | Vite, ESLint, Prettier, and app settings | `chore(config): ♻️ configure vite aliases`  |
+| `deps`       | Package installation or upgrades         | `build(deps): 🛠 add react router`           |
 
 ---
 

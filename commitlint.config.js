@@ -32,14 +32,9 @@ export default {
           if (!match) return [true];
 
           const subject = match[3];
-          const hasEmoji = /^(?:\p{Emoji_Presentation}|\p{Extended_Pictographic})/u.test(
-            subject,
-          );
+          const hasEmoji = /^(?:\p{Emoji_Presentation}|\p{Extended_Pictographic})/u.test(subject);
 
-          return [
-            hasEmoji,
-            'emoji is recommended in the header (e.g., "feat: ✨ add feature")',
-          ];
+          return [hasEmoji, 'emoji is recommended in the header (e.g., "feat: ✨ add feature")'];
         },
         'header-colon-space-warning': ({ header }) => {
           const colonIndex = header.indexOf(':');
